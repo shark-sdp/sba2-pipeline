@@ -3,4 +3,4 @@
       - Execute as: Me
       - Who has access: Anyone
    2. Salin URL yang diakhiri /exec, tempel di bawah ini (di dalam tanda kutip). */
-window.SBA2_API_URL = "PASTE_URL_WEB_APP_EXEC_DISINI";
+window.SBA2_API_URL = "https://script.google.com/macros/s/AKfycbxji2R7TjPqRWi0lipqY_qPGhKepYG0mgK6C6I-AArelroUFSjY7T7OOnA0CvCp3sAK/exec";
